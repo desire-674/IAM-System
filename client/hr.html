@@ -1,0 +1,58 @@
+<head>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+     <div class="header">
+            Employee Identity and Access Management Portal
+    </div>
+
+<h2>HR Dashboard</h2>
+
+
+<div class="container">
+
+    <h3>Add Employee</h3>
+    <input id="name" placeholder="Name">
+    <input id="email" placeholder="Email">
+    <input id="password" placeholder="Password">
+
+    <select id="role">
+    <option>Employee</option>
+    <option>HR</option>
+    </select>
+
+    <button onclick="add()">Add Employee</button>
+</div>
+
+<div class="dashboard">
+<table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Email</th>
+<th>Role</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody id="table"></tbody>
+</table>
+
+</div>
+
+<div class="logout-container">
+
+<button class="logout-btn" onclick="logout()">
+Logout
+</button>
+
+</div>
+
+<script src="js/hr.js"></script>
+</body>
+
+    <footer>
+    <div class="footer">
+        &copy; Desire Employee Identity and Access Management System
+    </div>
+</footer>
